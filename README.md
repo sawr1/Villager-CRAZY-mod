@@ -28,35 +28,8 @@ A comedic Minecraft **Fabric 26.4.1** prank mod featuring intimidate-to-freeload
    - Every free trade triggers angry/hurt villager sounds, `ANGRY_VILLAGER` particles, a brief hop/panic scurry, and a random English protest line in chat.
    - After **5+ free trades** with the same villager, plays a brief thunder sound effect and automatically unlocks the **`VASA Honorary Freeloader`** challenge advancement (`villager_troll:vasa_freeloader`).
 
-## Building from Source
-Make sure **JDK 25** is installed and active (`java -version` reports `25.x`):
-
-```bash
-# Linux / macOS
-./gradlew build
-
-# Windows
-gradlew.bat build
-```
-
-The compiled mod JAR is generated at `build/libs/villager_troll-1.0.0.jar`.
-
-To test locally in a development client:
-```bash
-# Linux / macOS
-./gradlew runClient
-
-# Windows
-gradlew.bat runClient
-```
-
-## Installation
-1. Install **Fabric Loader `0.20.1`** (or newer) for **Minecraft `26.4.1`** using **Java 25**.
-2. Download **Fabric API `0.170.1+26.4.1`** (or newer for `26.4.1`).
-3. Copy both `villager_troll-1.0.0.jar` and the Fabric API JAR into your `.minecraft/mods/` folder.
-
 ## Credits / AI Disclosure
-This project was developed with AI assistance from **Gemini** and **Claude** via **Antigravity**.
+This project was developed entirely with AI assistance from **Gemini** and **Claude** via **Antigravity**. **The entire project was written by AI (I was just testing AI tools and haven't even checked the code, so please proceed with ${\color{red}\textbf{CAUTION!!!}}$).**
 
 ## License
 Licensed under the [MIT License](LICENSE).
