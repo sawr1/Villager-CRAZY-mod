@@ -1,0 +1,19 @@
+{
+	"required": true,
+	"package": "com.villagertroll.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"AbstractVillagerMixin",
+		"MerchantContainerMixin",
+		"MerchantMenuMixin",
+		"MerchantResultSlotMixin",
+		"MobMixin",
+		"ServerPlayerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

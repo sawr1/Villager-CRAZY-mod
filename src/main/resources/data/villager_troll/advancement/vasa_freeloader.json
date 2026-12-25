@@ -1,0 +1,24 @@
+{
+	"parent": "minecraft:adventure/trade",
+	"display": {
+		"icon": {
+			"id": "minecraft:emerald"
+		},
+		"title": "VASA Honorary Freeloader",
+		"description": "Freeload 5+ times from a villager and live to tell the tale.",
+		"frame": "challenge",
+		"show_toast": true,
+		"announce_to_chat": true,
+		"hidden": false
+	},
+	"criteria": {
+		"freeload_five_times": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"requirements": [
+		[
+			"freeload_five_times"
+		]
+	]
+}

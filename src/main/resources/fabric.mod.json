@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "villager_troll",
+	"version": "${version}",
+	"name": "Villager Zero Dollar Club",
+	"description": "A comedic Minecraft Fabric 26.4.1 prank mod featuring intimidate-to-freeload zero-dollar villager trading, persistent stubborn payers, and obstacle-avoiding high-speed ground escapes.",
+	"authors": [
+		"Villager Zero Dollar Club"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/villager_troll/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.villagertroll.VillagerTrollMod"
+		],
+		"client": [
+			"com.villagertroll.client.VillagerTrollClient"
+		]
+	},
+	"mixins": [
+		"villager_troll.mixins.json",
+		{
+			"config": "villager_troll.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
