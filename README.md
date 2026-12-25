@@ -1,0 +1,2 @@
+# Villager-CRAZY-mod
+Minecraft Fabric (26.4.1) mod that makes villager-player interactions go crazy
