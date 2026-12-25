@@ -1,4 +1,4 @@
-# Villager Zero Dollar Club (`villager_troll`)
+# Villager Troll
 
 A comedic Minecraft **Fabric 26.4.1** prank mod featuring intimidate-to-freeload zero-dollar villager trading, persistent per-villager traits, obstacle-avoiding high-speed ground escapes, and a custom challenge advancement.
 
