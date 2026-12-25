@@ -29,7 +29,7 @@ A comedic Minecraft **Fabric 26.4.1** prank mod featuring intimidate-to-freeload
    - After **5+ free trades** with the same villager, plays a brief thunder sound effect and automatically unlocks the **`VASA Honorary Freeloader`** challenge advancement (`villager_troll:vasa_freeloader`).
 
 ## Credits / AI Disclosure
-This project was developed entirely with AI assistance from **Gemini** and **Claude** via **Antigravity**. **The entire project was written by AI (I was just testing AI tools and haven't even checked the code, so please proceed with ${\color{red}\textbf{CAUTION!!!}}$).**
+This project was developed entirely with AI assistance from **Gemini** and **Claude** via **Antigravity**. **The entire project was written by AI (I was just testing AI tools and haven't even checked the code, so please proceed with CAUTION!!!.**
 
 ## License
 Licensed under the [MIT License](LICENSE).
