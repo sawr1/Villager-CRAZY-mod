@@ -3,7 +3,7 @@
 A comedic Minecraft **Fabric 26.4.1** prank mod featuring intimidate-to-freeload zero-dollar villager trading, persistent per-villager traits, obstacle-avoiding high-speed ground escapes, and a custom challenge advancement.
 
 ## Compatibility & Versions
-- **Mod Name**: Villager Zero Dollar Club
+- **Mod Name**: Villager Troll
 - **Mod ID**: `villager_troll`
 - **Minecraft**: `26.4.1` (Fabric, unobfuscated)
 - **Fabric Loader**: `0.20.1` (`>=0.20.1`)
